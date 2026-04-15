@@ -1,0 +1,224 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحجز - Loving Homes Dog Care</title>
+    <link rel="stylesheet" href="../css/new-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="accessibility-toolbar" id="accessibilityToolbar">
+        <button class="access-btn lang-toggle-btn" id="langToggleBtn" title="تبديل اللغة">
+            <i class="fas fa-globe"></i><span>ع</span>
+        </button>
+        <button class="access-btn tts-btn-access" id="ttsBtn" title="قراءة النص">
+            <i class="fas fa-volume-up"></i>
+        </button>
+        <button class="access-btn font-btn" id="increaseFontBtn" title="تكبير الخط">
+            <i class="fas fa-font"></i><span class="font-label">A+</span>
+        </button>
+        <button class="access-btn font-btn" id="decreaseFontBtn" title="تصغير الخط">
+            <i class="fas fa-font"></i><span class="font-label">A-</span>
+        </button>
+        <button class="access-btn dark-mode-btn" id="darkModeBtn" title="الوضع الداكن">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i>
+                <span class="logo-text">Loving Homes</span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li><a href="services.html" class="nav-link" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+                <li><a href="packages.html" class="nav-link" data-ar="الباقات" data-en="Packages">الباقات</a></li>
+                <li><a href="gallery.html" class="nav-link" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+                <li><a href="booking.html" class="nav-link active" data-ar="الحجز" data-en="Booking">الحجز</a></li>
+                <li><a href="faq.html" class="nav-link" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a></li>
+                <li><a href="contact.html" class="nav-link" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title" data-ar="احجز موعدك" data-en="Book Appointment">احجز موعدك</h1>
+            <p class="page-subtitle" data-ar="املأ النموذج واحجز موعدك بسهولة" data-en="Fill out the form and book your appointment easily">املأ النموذج واحجز موعدك بسهولة</p>
+        </div>
+    </section>
+
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <h2 data-ar="احجز موعدك الآن" data-en="Book Your Appointment Now">احجز موعدك الآن</h2>
+                    <p data-ar="نحن متحمسون لاستقبال صديقك furry! املأ النموذج وسنتواصل معك قريباً." data-en="We're excited to welcome your furry friend! Fill out the form and we'll get back to you shortly.">نحن متحمسون لاستقبال صديقك furry! املأ النموذج وسنتواصل معك قريباً.</p>
+                    
+                    <div class="booking-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4 data-ar="اتصل بنا" data-en="Call Us">اتصل بنا</h4>
+                                <p>+852 1234 5678</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4 data-ar="راسلنا" data-en="Email Us">راسلنا</h4>
+                                <p>info@lovinghomes.hk</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4 data-ar="زورنا" data-en="Visit Us">زورنا</h4>
+                                <p data-ar="هونغ كونغ" data-en="Hong Kong">هونغ كونغ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="booking-form-container">
+                    <form class="booking-form" id="bookingForm">
+                        <h3 data-ar="نموذج الحجز" data-en="Booking Form">نموذج الحجز</h3>
+                        
+                        <div class="form-group">
+                            <label data-ar="اسمك" data-en="Your Name">اسمك</label>
+                            <input type="text" id="name" name="name" required data-ar-placeholder="أدخل اسمك" data-en-placeholder="Enter your name" placeholder="أدخل اسمك">
+                            <span class="error-message">Please enter your name</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-ar="رقم الهاتف" data-en="Phone Number">رقم الهاتف</label>
+                            <input type="tel" id="phone" name="phone" required data-ar-placeholder="أدخل رقم الهاتف" data-en-placeholder="Enter phone number" placeholder="أدخل رقم الهاتف">
+                            <span class="error-message">Please enter your phone number</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" required data-ar-placeholder="أدخل البريد الإلكتروني" data-en-placeholder="Enter email" placeholder="أدخل البريد الإلكتروني">
+                            <span class="error-message">Please enter a valid email</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-ar="اسم الكلب" data-en="Dog's Name">اسم الكلب</label>
+                            <input type="text" id="dogName" name="dogName" required data-ar-placeholder="أدخل اسم الكلب" data-en-placeholder="Enter dog's name" placeholder="أدخل اسم الكلب">
+                            <span class="error-message">Please enter your dog's name</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-ar="نوع الخدمة" data-en="Service Type">نوع الخدمة</label>
+                            <select id="service" name="service" required>
+                                <option value="" data-ar="اختر الخدمة" data-en="Select Service">اختر الخدمة</option>
+                                <option value="daycare" data-ar="رعاية النهار" data-en="Day Care">رعاية النهار</option>
+                                <option value="training" data-ar="تدريب الكلاب" data-en="Dog Training">تدريب الكلاب</option>
+                                <option value="grooming" data-ar="العناية الشاملة" data-en="Complete Grooming">العناية الشاملة</option>
+                                <option value="overnight" data-ar="الإقامة الليلية" data-en="Overnight Stay">الإقامة الليلية</option>
+                                <option value="walking" data-ar="المشي والتمارين" data-en="Walking & Exercise">المشي والتمارين</option>
+                            </select>
+                            <span class="error-message">Please select a service</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-ar="التاريخ المفضل" data-en="Preferred Date">التاريخ المفضل</label>
+                            <input type="date" id="date" name="date" required>
+                            <span class="error-message">Please select a date</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-ar="ملاحظات إضافية" data-en="Additional Notes">ملاحظات إضافية</label>
+                            <textarea id="notes" name="notes" rows="4" data-ar-placeholder="أي ملاحظات خاصة..." data-en-placeholder="Any special notes..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block" data-ar="تأكيد الحجز" data-en="Confirm Booking">تأكيد الحجز</button>
+                    </form>
+                    
+                    <div class="success-message" id="successMessage">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3 data-ar="شكراً لك!" data-en="Thank You!">شكراً لك!</h3>
+                        <p data-ar="تم استلام حجزك بنجاح. سنتواصل معك قريباً." data-en="Your booking has been received successfully. We will contact you shortly.">تم استلام حجزك بنجاح. سنتواصل معك قريباً.</p>
+                        <button class="btn btn-primary" onclick="closeSuccessMessage()" data-ar="حجز آخر" data-en="Book Another">حجز آخر</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-paw"></i>
+                        <span>Loving Homes</span>
+                    </a>
+                    <p data-ar="شريكك الموثوق في تقديم أفضل رعاية لكلبك. نعامل كل كلب كعائلة." data-en="Your trusted partner in providing the best care for your dog. We treat every dog like family.">شريكك الموثوق في تقديم أفضل رعاية لكلبك. نعامل كل كلب كعائلة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                        <li><a href="services.html" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+                        <li><a href="packages.html" data-ar="الباقات" data-en="Packages">الباقات</a></li>
+                        <li><a href="gallery.html" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+                        <li><a href="booking.html" data-ar="الحجز" data-en="Booking">الحجز</a></li>
+                        <li><a href="faq.html" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a></li>
+                        <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h3 data-ar="خدماتنا" data-en="Our Services">خدماتنا</h3>
+                    <ul>
+                        <li><a href="services.html" data-ar="رعاية النهار" data-en="Day Care">رعاية النهار</a></li>
+                        <li><a href="services.html" data-ar="تدريب الكلاب" data-en="Dog Training">تدريب الكلاب</a></li>
+                        <li><a href="services.html" data-ar="العناية بالكلاب" data-en="Dog Grooming">العناية بالكلاب</a></li>
+                        <li><a href="services.html" data-ar="الإقامة الليلية" data-en="Overnight Stay">الإقامة الليلية</a></li>
+                        <li><a href="services.html" data-ar="المشي مع الكلاب" data-en="Dog Walking">المشي مع الكلاب</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-ar="هونغ كونغ" data-en="Hong Kong">هونغ كونغ</span></li>
+                        <li><i class="fas fa-phone"></i> +852 1234 5678</li>
+                        <li><i class="fas fa-envelope"></i> info@lovinghomes.hk</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Loving Homes Dog Care. <span data-ar="جميع الحقوق محفوظة" data-en="All Rights Reserved">جميع الحقوق محفوظة</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
+

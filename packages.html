@@ -1,0 +1,238 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الباقات - Loving Homes Dog Care</title>
+    <link rel="stylesheet" href="../css/new-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="accessibility-toolbar" id="accessibilityToolbar">
+        <button class="access-btn lang-toggle-btn" id="langToggleBtn" title="تبديل اللغة">
+            <i class="fas fa-globe"></i><span>ع</span>
+        </button>
+        <button class="access-btn tts-btn-access" id="ttsBtn" title="قراءة النص">
+            <i class="fas fa-volume-up"></i>
+        </button>
+        <button class="access-btn font-btn" id="increaseFontBtn" title="تكبير الخط">
+            <i class="fas fa-font"></i><span class="font-label">A+</span>
+        </button>
+        <button class="access-btn font-btn" id="decreaseFontBtn" title="تصغير الخط">
+            <i class="fas fa-font"></i><span class="font-label">A-</span>
+        </button>
+        <button class="access-btn dark-mode-btn" id="darkModeBtn" title="الوضع الداكن">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i>
+                <span class="logo-text">Loving Homes</span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li><a href="services.html" class="nav-link" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+                <li><a href="packages.html" class="nav-link active" data-ar="الباقات" data-en="Packages">الباقات</a></li>
+                <li><a href="gallery.html" class="nav-link" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+                <li><a href="booking.html" class="nav-link" data-ar="الحجز" data-en="Booking">الحجز</a></li>
+                <li><a href="faq.html" class="nav-link" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a></li>
+                <li><a href="contact.html" class="nav-link" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title" data-ar="الباقات" data-en="Packages">الباقات</h1>
+            <p class="page-subtitle" data-ar="اختر الخطة المناسبة لكلبك" data-en="Choose the right plan for your dog">اختر الخطة المناسبة لكلبك</p>
+        </div>
+    </section>
+
+    <section class="pricing-section">
+        <div class="container">
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <h3 data-ar="باقة اليوم الواحد" data-en="One-day">باقة اليوم الواحد</h3>
+                        <div class="pricing-price">
+                            <span class="currency">HKD</span>
+                            <span class="amount">300</span>
+                            <span class="period" data-ar="/يوم" data-en="/day">/يوم</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> <span data-ar="إشراف 8 ساعات" data-en="8-hour supervision">إشراف 8 ساعات</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="اللعب والنشاط" data-en="Play and activity">اللعب والنشاط</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="وجبتان" data-en="Two meals">وجبتان</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="تحديث يومي" data-en="Daily update">تحديث يومي</span></li>
+                            <li class="unavailable"><i class="fas fa-times"></i> <span data-ar="الإقامة الليلية" data-en="Overnight stay">الإقامة الليلية</span></li>
+                            <li class="unavailable"><i class="fas fa-times"></i> <span data-ar="تدريب" data-en="Training">تدريب</span></li>
+                        </ul>
+                    </div>
+                    <div class="pricing-footer">
+                        <a href="booking.html?service=oneday" class="btn btn-outline" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h3 data-ar="باقة كلاسيك" data-en="Classic">باقة كلاسيك</h3>
+                        <div class="pricing-price">
+                            <span class="currency">HKD</span>
+                            <span class="amount">800</span>
+                            <span class="period" data-ar="/أسبوع" data-en="/week">/أسبوع</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> <span data-ar="إقامة كاملة" data-en="Full stay">إقامة كاملة</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="رعاية 12 ساعة" data-en="12-hour care">رعاية 12 ساعة</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="وجبات مغذية" data-en="Nutritious meals">وجبات مغذية</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="تحديثات مستمرة" data-en="Continuous updates">تحديثات مستمرة</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="جولات مشي" data-en="Walking tours">جولات مشي</span></li>
+                            <li class="unavailable"><i class="fas fa-times"></i> <span data-ar="تدريب" data-en="Training">تدريب</span></li>
+                        </ul>
+                    </div>
+                    <div class="pricing-footer">
+                        <a href="booking.html?service=classic" class="btn btn-outline" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-badge" data-ar="الأكثر شعبية" data-en="Most Popular">الأكثر شعبية</div>
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3 data-ar="باقة بريميوم" data-en="Premium">باقة بريميوم</h3>
+                        <div class="pricing-price">
+                            <span class="currency">HKD</span>
+                            <span class="amount">1,500</span>
+                            <span class="period" data-ar="/أسبوع" data-en="/week">/أسبوع</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> <span data-ar="إقامة كاملة" data-en="Full stay">إقامة كاملة</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="رعاية 24 ساعة" data-en="24-hour care">رعاية 24 ساعة</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="تدريب يومي" data-en="Daily training">تدريب يومي</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="العناية الشاملة" data-en="Full grooming">العناية الشاملة</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="تحديثات مستمرة" data-en="Continuous updates">تحديثات مستمرة</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="جولات مشي" data-en="Walking tours">جولات مشي</span></li>
+                        </ul>
+                    </div>
+                    <div class="pricing-footer">
+                        <a href="booking.html?service=premium" class="btn btn-primary" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-sliders-h"></i>
+                        </div>
+                        <h3 data-ar="باقة مخصصة" data-en="Custom">باقة مخصصة</h3>
+                        <div class="pricing-price">
+                            <span class="currency">HKD</span>
+                            <span class="amount" data-ar="السعر حسب الطلب" data-en="Price on Request">السعر حسب الطلب</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> <span data-ar="اختر خدماتك" data-en="Choose your services">اختر خدماتك</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="جدول مرن" data-en="Flexible schedule">جدول مرن</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="احتياجات خاصة" data-en="Special needs">احتياجات خاصة</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="استشارة مجانية" data-en="Free consultation">استشارة مجانية</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="دعم مخصص" data-en="Custom support">دعم مخصص</span></li>
+                            <li><i class="fas fa-check"></i> <span data-ar="أسعار تنافسية" data-en="Competitive pricing">أسعار تنافسية</span></li>
+                        </ul>
+                    </div>
+                    <div class="pricing-footer">
+                        <a href="booking.html?service=custom" class="btn btn-outline" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-paw"></i>
+                        <span>Loving Homes</span>
+                    </a>
+                    <p data-ar="شريكك الموثوق في تقديم أفضل رعاية لكلبك. نعامل كل كلب كعائلة." data-en="Your trusted partner in providing the best care for your dog. We treat every dog like family.">شريكك الموثوق في تقديم أفضل رعاية لكلبك. نعامل كل كلب كعائلة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                        <li><a href="services.html" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+                        <li><a href="packages.html" data-ar="الباقات" data-en="Packages">الباقات</a></li>
+                        <li><a href="gallery.html" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+                        <li><a href="booking.html" data-ar="الحجز" data-en="Booking">الحجز</a></li>
+                        <li><a href="faq.html" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a></li>
+                        <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h3 data-ar="خدماتنا" data-en="Our Services">خدماتنا</h3>
+                    <ul>
+                        <li><a href="services.html" data-ar="رعاية النهار" data-en="Day Care">رعاية النهار</a></li>
+                        <li><a href="services.html" data-ar="تدريب الكلاب" data-en="Dog Training">تدريب الكلاب</a></li>
+                        <li><a href="services.html" data-ar="العناية بالكلاب" data-en="Dog Grooming">العناية بالكلاب</a></li>
+                        <li><a href="services.html" data-ar="الإقامة الليلية" data-en="Overnight Stay">الإقامة الليلية</a></li>
+                        <li><a href="services.html" data-ar="المشي مع الكلاب" data-en="Dog Walking">المشي مع الكلاب</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-ar="هونغ كونغ" data-en="Hong Kong">هونغ كونغ</span></li>
+                        <li><i class="fas fa-phone"></i> +852 1234 5678</li>
+                        <li><i class="fas fa-envelope"></i> info@lovinghomes.hk</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Loving Homes Dog Care. <span data-ar="جميع الحقوق محفوظة" data-en="All Rights Reserved">جميع الحقوق محفوظة</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
+
